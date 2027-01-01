@@ -1,0 +1,8 @@
+01-01 03:18:37.919 I/WiseKitchen( 3176): recipes loaded version=202701010311 recipes=93 guides=9
+01-01 03:18:39.196 I/WiseKitchen( 3176): recipes up to date version=202701010311
+01-01 03:18:39.309 I/WiseKitchen( 3176): app update none (installed 10001, latest 10001)
+01-01 03:18:46.974 I/WiseKitchen( 3176): opened air-fryer-chicken-tenders
+01-01 03:18:55.517 I/WiseKitchen( 3176): opened garlic-herb-butter-roast-chicken
+01-01 03:19:01.616 I/WiseKitchen( 3176): opened dim-sum-chicken-feet-pressure-cooker
+01-01 03:19:09.353 I/WiseKitchen( 3176): opened sous-vide-cheat-sheet
+01-01 03:19:26.152 I/WiseKitchen( 3176): opened peking-duck
