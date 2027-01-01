@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": 202611252121,
- "updated": "2026-11-25",
- "contentHash": "37d00db01ff4123c6ebf2b49682a0f81aa1a98862d4a86fb60bd48c1654b0a99",
+ "version": 202701010311,
+ "updated": "2027-01-01",
+ "contentHash": "5dfb158e65bbc88331d1da38ec8a28bec790ed73cfc134f2b194473f5b39c749",
  "title": "The Wise Kitchen",
  "about": [
   "The recipes and kitchen notes here started as the Food/Recipes folder in Jonathan's bookmarks, gathered in November 2026, and new favorites are added as they turn up.",
@@ -2140,6 +2140,64 @@
       }
      ],
      "tips": []
+    },
+    {
+     "id": "honey-ginger-lemon-glazed-salmon",
+     "kind": "recipe",
+     "title": "Honey-Ginger-Lemon Glazed Salmon",
+     "added": "2027-01-01",
+     "serves": "2",
+     "time": "Prep 10 min · Cook 14 min",
+     "temp": "400°F / 200°C, then broil",
+     "note": "Baked salmon under a sticky, lightly caramelized glaze, with fresh ginger and lemon to cut through the richness of the fish.",
+     "ingredients": [
+      {
+       "title": "Salmon",
+       "items": [
+        "2 Atlantic salmon fillets (about 6 oz each)",
+        "Kosher salt and black pepper"
+       ]
+      },
+      {
+       "title": "Glaze",
+       "items": [
+        "2 tbsp honey",
+        "1 tbsp fresh lemon juice",
+        "1 tsp finely grated lemon zest",
+        "1 tbsp freshly grated ginger",
+        "1 tbsp soy sauce (see tips for a swap)",
+        "½ tsp garlic powder (or 1 garlic clove, minced)",
+        "¼ tsp red pepper flakes or cracked black pepper"
+       ]
+      }
+     ],
+     "method": [
+      {
+       "title": null,
+       "steps": [
+        {
+         "text": "Heat the oven to 400°F (200°C). Line a baking sheet with foil or parchment so the honey doesn't stick."
+        },
+        {
+         "text": "Pat the salmon completely dry, season lightly with salt and pepper, and set the fillets skin-side down on the sheet."
+        },
+        {
+         "text": "Whisk the honey, ginger, lemon zest, lemon juice, soy sauce, garlic powder and pepper flakes together in a small bowl."
+        },
+        {
+         "text": "Brush half the glaze over the fillets. Bake 10–12 minutes, until the thickest part reads 125–130°F (52–54°C) for a moist, medium center, or flakes easily with a fork."
+        },
+        {
+         "text": "Spoon the rest of the glaze over the top and broil on high for 1–2 minutes, watching closely, until the glaze bubbles and turns golden brown without burning."
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "Always line the pan; honey bakes onto a bare sheet fast.",
+      "Pull the salmon at 125–130°F (52–54°C) for tender, medium fish. Carryover heat keeps cooking it a little after the broiler.",
+      "No soy sauce? Use 1 tbsp olive oil or melted butter plus ½ tsp kosher salt."
+     ]
     },
     {
      "id": "lemon-garlic-swordfish",
